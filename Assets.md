@@ -5,6 +5,8 @@ Resources in the game
 - Submarine
 - Destroyer
 - Small Ship
+
+(http://www.mobygames.com/images/shots/l/597903-battleship-windows-screenshot-main-menu.png)
 ### Weapons
 - Cannon
 - Torpedo
