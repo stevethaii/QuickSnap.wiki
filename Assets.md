@@ -35,3 +35,8 @@ It contains:
 - A sketched map in battleship game
 ![Battleship board sketch](http://board-games-galore.wikia.com/wiki/File:Battleship-grid.jpg?raw=true)
 - The board in game
+### Setup ships to board
+![](http://cdn.makeuseof.com/wp-content/uploads/2010/09/Battleship01.png?0c4e2d?raw=true)
+### End screen
+![](https://user-images.githubusercontent.com/42259065/44382308-bc054580-a557-11e8-8b32-e874f3c5a0a1.jpg?raw=true)
+![](https://user-images.githubusercontent.com/42259065/44382327-d17a6f80-a557-11e8-842f-2ca82c78e722.jpg?raw=true)
