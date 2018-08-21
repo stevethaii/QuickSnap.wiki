@@ -14,9 +14,9 @@ It contains:
 
 ![Five types of ships](http://www.targets.ws/assets/battleship-target-3-small300.gif?raw=true)
 ### Weapons
-- Cannon
-- Torpedo
-- Depth Charge
+- [Cannon](https://user-images.githubusercontent.com/42259065/44381553-2f0cbd00-a554-11e8-8da5-a65bc7aa776b.jpg)
+- [Torpedo](https://user-images.githubusercontent.com/42259065/44381658-ae01f580-a554-11e8-8bdf-d790aa4a72d5.jpg)
+- Depth Charge or anti-Sona
 - [Missile](https://user-images.githubusercontent.com/42259065/44381016-c3c1eb80-a551-11e8-9027-b16480cf8a18.jpg)
 - [Cannon Ammunition](https://user-images.githubusercontent.com/42259065/44381436-a4c45900-a553-11e8-866a-64cbf70099e5.jpg)
 - [Sea Mine](https://user-images.githubusercontent.com/42259065/44381142-4185f700-a552-11e8-827f-d8adc3dbdd8e.jpg)
