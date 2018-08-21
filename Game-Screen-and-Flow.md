@@ -4,6 +4,7 @@ The basic view of the game (classic physical equiment):
 
 
 The basic view of the game (digital environment):
+
 *Display target grit on the left hand side which represents the opponent's fleet field without showing any detail about his/her ships'locations and player's fleet field will be on the right with red dots organised as represent the player's ships on the grid.
 
 *Coordinate box where player insert the x values and y values corresponding the spot where they want to shoot at on the target map. 
