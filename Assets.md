@@ -32,5 +32,5 @@ It contains:
 ### Game Boards
 - A sketched map in battleship game
 
-[Battleship board sketch](http://board-games-galore.wikia.com/wiki/File:Battleship-grid.jpg?raw=true)
+![Battleship board sketch](http://board-games-galore.wikia.com/wiki/File:Battleship-grid.jpg?raw=true)
 - The board in game
