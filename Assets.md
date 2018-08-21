@@ -30,4 +30,4 @@ Ref: [Five types of ships](http://www.targets.ws/assets/battleship-target-3-smal
 - Level Map
 - Background
 ### Boards
-
+![Battleship board sketch](http://board-games-galore.wikia.com/wiki/File:Battleship-grid.jpg)
