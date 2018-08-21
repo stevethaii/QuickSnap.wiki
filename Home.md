@@ -1,5 +1,5 @@
 
-## Welcome to VinGroup's wiki !!
+## Welcome to Battleship wiki !!
 
 Team members:
 * Khoa Tran - 101083743
