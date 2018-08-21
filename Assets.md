@@ -1,4 +1,4 @@
-Resources in the game
+## Resources in the game
 ### Main Menu
 It contains: 
 + Game mode(classic, salvo, superweapon)
@@ -29,3 +29,5 @@ Ref: [Five types of ships](http://www.targets.ws/assets/battleship-target-3-smal
 - Hit Icon
 - Level Map
 - Background
+### Boards
+
