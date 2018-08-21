@@ -6,6 +6,7 @@
 ### Naval Battle phase
 - After both players place their ships, players alternate turns taking shots at their opponent's ships. Each shot will either be a miss (no enemy ship in that position) or a hit (an enemy ship is present in the square.)
 ![](https://user-images.githubusercontent.com/42259065/44386640-71d79080-a566-11e8-820c-4d12cbef115a.jpg?raw=true)
+
 There are many game modes they can select:
 ### Classic
 In Basic mode, the players can get 1-4 shots per turn. In classic mode, It can have 1 shot per turn. In speedy tab, it can give 4 shots per turn.
