@@ -29,7 +29,9 @@ It contains:
 - Fire Button
 - Miss Icon
 - Hit Icon
+
 ![](https://user-images.githubusercontent.com/42259065/44383154-1653d580-a55b-11e8-9042-c276c814bb95.png?raw=true)
+
 - Level Map
 - Background
 ### Game Boards
