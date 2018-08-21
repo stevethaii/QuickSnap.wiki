@@ -13,7 +13,7 @@ In Basic mode, the players can get 1-4 shots per turn. In classic mode, It can h
 ### Powerups
 At the start of the game, each grid may get 5 powerup pods randomly.Moreover, they may get powerups pods more than opponents or not. Powerups are included in the default pogo tag or Speedy tab
 ### Salvo
-- For each turn, a plyer can shot equal to the number of ships they have afloat. Salvo mode is included in the default pogo tab.
+For each turn, a plyer can shot equal to the number of ships they have afloat. Salvo mode is included in the default pogo tab.
 ### Target Plus One
 Target Plus One is an option in Classic mode to shot 1 per one turn. For example, if this option has been chosen when the player gets a hit they get another turn.
 ### Powerups Explained 
