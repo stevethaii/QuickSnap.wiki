@@ -22,8 +22,12 @@ On a 10:10 grid, two player game will fight to each other, they attack by pressi
 
 * Heat Seeking Missiles - If you get 2 or more powerups in the same turn, they will combine to give you Heat Seeking Missiles (one missile for each powerup combined.) Heat Seeking Missiles automatically hit your opponent's ships at the beginning of next turn, and then you get to take your turn normally.
 
+**Game Start**
+
 The game starts with the same navy is divided into 2 sides:
 
+
+**Gameplay**
 
 On the board, we can place the ships anywhere we want as long as they:
 * Do not overlap
