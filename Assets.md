@@ -18,11 +18,12 @@ It contains:
 - Torpedo
 - Depth Charge
 - [Missile](https://user-images.githubusercontent.com/42259065/44381016-c3c1eb80-a551-11e8-9027-b16480cf8a18.jpg)
-- Cannon Ammunition
-- Sea Mine
-- Torpedo Ammunition
+- [Cannon Ammunition](https://user-images.githubusercontent.com/42259065/44381436-a4c45900-a553-11e8-866a-64cbf70099e5.jpg)
+- [Sea Mine](https://user-images.githubusercontent.com/42259065/44381142-4185f700-a552-11e8-827f-d8adc3dbdd8e.jpg)
+- [Torpedo Ammunition](https://user-images.githubusercontent.com/42259065/44381377-5f079080-a553-11e8-8bbc-a80ae201a6bd.jpg)
 - Depth Charge Ammunition
-- Missile Ammunition
+- [Missile Ammunition](https://user-images.githubusercontent.com/42259065/44381260-d2f56900-a552-11e8-84ff-bb11241b110a.jpg)
+- [Chain Gun from Helicopter](https://user-images.githubusercontent.com/42259065/44381177-67130080-a552-11e8-8c18-389d81c4f958.jpg)
 ### Other
 - Cross-hair
 - Fire Button
