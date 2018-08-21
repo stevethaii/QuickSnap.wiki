@@ -1,4 +1,9 @@
 Resources in the game
+### Main Menu
+- It contains: 
++ Game mode(classic, salvo, superweapon)
++ Menu: Settings, Help & About and Exit
+
 ### Ships
 - Battleship
 - Aircraft Carrier
