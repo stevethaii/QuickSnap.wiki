@@ -29,5 +29,8 @@ Ref: [Five types of ships](http://www.targets.ws/assets/battleship-target-3-smal
 - Hit Icon
 - Level Map
 - Background
-### Boards
+### Game Boards
+- A sketched map in battleship game
+
 [Battleship board sketch](http://board-games-galore.wikia.com/wiki/File:Battleship-grid.jpg)
+- The image in game
