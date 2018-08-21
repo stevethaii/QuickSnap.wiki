@@ -2,7 +2,7 @@
 ### Main Menu
 It contains: 
 + Game mode(classic, salvo, superweapon)
-+ Menu: Settings, Help & About and Exit
++ Menu: Settings,[Settings](https://user-images.githubusercontent.com/42259065/44381504-f2d95c80-a553-11e8-9f8b-6e8f4e6e89ed.jpg)& About and Exit
 
 ![Main Menu](http://www.mobygames.com/images/shots/l/597903-battleship-windows-screenshot-main-menu.png?raw=true)
 ### Ships
