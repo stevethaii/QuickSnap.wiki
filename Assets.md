@@ -16,7 +16,6 @@ Resources in the game
 - Torpedo Ammunition
 - Depth Charge Ammunition
 - Missile Ammunition
-(http://www.mobygames.com/images/shots/l/597903-battleship-windows-screenshot-main-menu.png)	
 ### Other
 - Cross-hair
 - Fire Button
