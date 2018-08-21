@@ -4,6 +4,7 @@ It contains:
 + Game mode(classic, salvo, superweapon)
 + Menu: Settings, Help & About and Exit
 
+Ref: [Main Menu](http://www.mobygames.com/images/shots/l/597903-battleship-windows-screenshot-main-menu.png)
 ### Ships
 - Battleship
 - Aircraft Carrier
@@ -11,7 +12,7 @@ It contains:
 - Destroyer
 - Small Ship
 
-(http://www.mobygames.com/images/shots/l/597903-battleship-windows-screenshot-main-menu.png)
+Ref: [Five types of ships](http://www.mobygames.com/images/shots/l/597903-battleship-windows-screenshot-main-menu.png)
 ### Weapons
 - Cannon
 - Torpedo
