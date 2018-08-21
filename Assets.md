@@ -25,7 +25,7 @@ It contains:
 - [Missile Ammunition](https://user-images.githubusercontent.com/42259065/44381260-d2f56900-a552-11e8-84ff-bb11241b110a.jpg)
 - [Chain Gun from Helicopter](https://user-images.githubusercontent.com/42259065/44381177-67130080-a552-11e8-8c18-389d81c4f958.jpg)
 ### Other
-- Cross-hair
+- [Cross-Hair](https://user-images.githubusercontent.com/42259065/44382593-e4417400-a558-11e8-8b23-6d7d4002b7c8.jpg)
 - Fire Button
 - Miss Icon
 - Hit Icon
