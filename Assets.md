@@ -1,6 +1,6 @@
 Resources in the game
 ### Main Menu
-- It contains: 
+#  It contains: 
 + Game mode(classic, salvo, superweapon)
 + Menu: Settings, Help & About and Exit
 
