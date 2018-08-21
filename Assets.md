@@ -12,7 +12,7 @@ Ref: [Main Menu](http://www.mobygames.com/images/shots/l/597903-battleship-windo
 - Destroyer
 - Small Ship
 
-Ref: [Five types of ships](http://www.mobygames.com/images/shots/l/597903-battleship-windows-screenshot-main-menu.png)
+Ref: [Five types of ships](http://www.targets.ws/assets/battleship-target-3-small300.gif)
 ### Weapons
 - Cannon
 - Torpedo
