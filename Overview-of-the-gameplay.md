@@ -15,6 +15,17 @@ Our game is being built in a REPL interface. On the other hand, there are about 
 * Ship Fire Sequence
 * End Game Sequence
 
+**COMPONENTS OF THE GAME**
+
+* Coordinates: this is the most simple unit in the game. It displays a row and column location where ships shot.
+
+* Game Board: the place players put their ships into.
+
+* Firing Board: where players place their own shots and their results.
+
+* Panels: the individual spaces of the board can be fired at.
+
+* Ships: main component, there are 5 kinds of ships are used by players in the game.
 
 
 
