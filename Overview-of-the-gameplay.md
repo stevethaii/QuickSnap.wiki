@@ -1,4 +1,4 @@
-Story of Battle ships:
+**Story of Battle ships:**
 
 The game created based on true stories about battleships happened all over the world. Ideas come up after we watched past battleships.
 
