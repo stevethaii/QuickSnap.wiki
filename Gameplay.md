@@ -28,6 +28,8 @@ The game starts with the same navy is divided into 2 sides:
 
 <img width="203" alt="battle1" src="https://user-images.githubusercontent.com/42259058/44439353-9420eb00-a606-11e8-889c-6c424bba1892.png?raw=true">
 
+<img width="531" alt="battle" src="https://user-images.githubusercontent.com/42259058/44439465-fa0d7280-a606-11e8-8c2d-0da50999cda8.png?raw=true">
+
 **Gameplay**
 
 On the board, we can place the ships anywhere we want as long as they:
