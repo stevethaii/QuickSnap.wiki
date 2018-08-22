@@ -26,6 +26,7 @@ On a 10:10 grid, two player game will fight to each other, they attack by pressi
 
 The game starts with the same navy is divided into 2 sides:
 
+<img width="203" alt="battle1" src="https://user-images.githubusercontent.com/42259058/44439353-9420eb00-a606-11e8-889c-6c424bba1892.png?raw=true">
 
 **Gameplay**
 
