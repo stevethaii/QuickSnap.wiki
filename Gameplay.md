@@ -39,3 +39,4 @@ After each player has placed all ships, the game starts. Next, the player is cho
 The player will hit their enemy, if the coordinates of the grid he selected is the same to the enemy ship's. Otherwise, it is a "miss" if it is a wrong position's coordinates, then, the turn is over and the other player can start to fire a missile. Finally, if it is a "hit", the player can make other missile shot to another until one is missed.
 
 An announcement "sunk my battleship" can be sent if squares of ships have been shot. In conclude, the game is over if a player's ships have been wiped out.
+![](https://user-images.githubusercontent.com/42259058/44437828-84ea6f00-a5ff-11e8-9828-62c170320721.jpg?raw=true)
