@@ -21,5 +21,6 @@ Coding standard and convention is important in a team to give the useful purpose
 * Underscores in identifiers, with exceptions to private static variables
 * Explicitly specify a type of an enum or values of enums *suffix enum names with Enum
 More details, the documentation and more information of naming convention can be found here:
+
 https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions
 
