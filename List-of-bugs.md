@@ -1,3 +1,6 @@
+1. placing boats on the grid: the selected boat doesn't appear at the selected spot chosen on the grid, it jumps randomly on the grid.
+2. rotating selected ship on the grid is unable. 
+3. the game does not give the results after the game ends.  
 ###  Change parameters of the function that should fit the converted code
 
 The 'KeyCode' does not include a definition for 'vk_ESCAPE', 'vk_UP', 'vk_DOWN', 'vk_LEFT', 'vk_RIGHT'
