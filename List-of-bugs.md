@@ -1,7 +1,9 @@
-1. placing boats on the grid: the selected boat doesn't appear at the selected spot chosen on the grid, it jumps randomly on the grid.
-2. rotating selected ship on the grid is unable. 
-3. the game does not give the results after the game ends.
-4. does not save the score of the game.   
+1. Error in placing boats on the grid: The selected boat doesn't appear at the chosen spots as the player's mouse pointing at on the grid, it jumps randomly on the grid.
+2. There is no results table when the game ends:The results table summarises all the number of shots each player made during the game, percentages of hit and missed shots of each player. Number of shunk ships and the kinds of those ships.
+3. Players can not rotate their selected ship on the grid.
+4. Unable to save the results from previous games: players are unable review their results from previous games.
+
+  
 ###  Change parameters of the function that should fit the converted code
 
 The 'KeyCode' does not include a definition for 'vk_ESCAPE', 'vk_UP', 'vk_DOWN', 'vk_LEFT', 'vk_RIGHT'
