@@ -7,7 +7,7 @@ Fix the bug
 
 ![rowcolfix](https://user-images.githubusercontent.com/42259065/46581667-5974f400-ca88-11e8-8217-287bcafc1182.PNG?raw=true)
 
-##2. There is no results table when the game ends:The results table summarises all the number of shots each player made during the game, percentages of hit and missed shots of each player. Number of shunk ships and the kinds of those ships.
+### 2. There is no results table when the game ends:The results table summarises all the number of shots each player made during the game, percentages of hit and missed shots of each player. Number of shunk ships and the kinds of those ships.
 
 We have extended the feature for the ending game part
 
