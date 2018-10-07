@@ -26,7 +26,12 @@ Fix bugs
 
 ![loadbitmapf](https://user-images.githubusercontent.com/42259065/46581799-27649180-ca8a-11e8-9af9-fae09252f2ff.PNG?raw=true)
 
-### 4. Unable to save the results from previous games: players are unable review their results from previous games.
+### 4. EndingGameController contains one error about DrawTextLines and we have fixed it 
+![drawtextlinesfixed](https://user-images.githubusercontent.com/42259065/46581905-8b3b8a00-ca8b-11e8-9b54-1db494a8e637.PNG?raw=true)
+
+![drawtextlines](https://user-images.githubusercontent.com/42259065/46581906-8b3b8a00-ca8b-11e8-9ef9-614ac1166b08.PNG?raw=true)
+
+
 
   
 
