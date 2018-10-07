@@ -27,7 +27,7 @@ Fix bugs
 
 ![drawtextlines](https://user-images.githubusercontent.com/42259065/46581906-8b3b8a00-ca8b-11e8-9ef9-614ac1166b08.PNG?raw=true)
 
-### MenuController has one error about DrawTextLines and we have fixed the same way by changing the parameters
+### 5. MenuController has one error about DrawTextLines and we have fixed the same way by changing the parameters
 
 ![drawtextlines](https://user-images.githubusercontent.com/42259065/46581947-f6855c00-ca8b-11e8-94ee-0fb4b05b2fe3.PNG?raw=true)
 
