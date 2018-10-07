@@ -9,10 +9,6 @@ Fix the bug
 
 ### 2. There is no results table when the game ends:The results table summarises all the number of shots each player made during the game, percentages of hit and missed shots of each player. Number of shunk ships and the kinds of those ships.
 
-We have extended the feature for the ending game part
-
-
-![extended](https://user-images.githubusercontent.com/42259065/46581719-2e3ed480-ca89-11e8-8e7a-2ee0d49dd5a1.PNG?raw=true)
 
 ### 3. Game resources errors that have some bugs from the code conversion. For example, we found DrawTextlines and Drawbitmap contain the missing parameters or incorrect name
 Found bugs
