@@ -1,6 +1,5 @@
-* Difficulty placing ships [Doing]
-* Not placing ships at mouse location [Doing]
+* the ships are not placed in the selected spot of where the mouse points at.[fixing]
 * Issues with removing ships [Doing]
 * Issues with flipping ships [Doing]
 * When clicking play, instead of playing the game , it tries to place the selected ship [Working on it]
-* Doesn't display loss screen but sends you to the Main Menu [Doing]
+* Doesn't display losser/winner screen but sends players straight to the Main Menu [Doing]
