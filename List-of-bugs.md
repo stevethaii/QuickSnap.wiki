@@ -1,8 +1,7 @@
 ## 1. Error in placing boats on the grid: The selected boat doesn't appear at the chosen spots as the player's mouse pointing at on the grid, it jumps randomly on the grid.
 
 Found the bug
-
-![rowcolbug](https://user-images.githubusercontent.com/42259065/46581664-42360680-ca88-11e8-996d-7445ead2e0b6.PNG?raw=true)
+![untitled](https://user-images.githubusercontent.com/42259144/46715512-08dde080-ccac-11e8-872e-7da8707ce6a2.png?raw=true)
 Fix the bug
 
 ![rowcolfix](https://user-images.githubusercontent.com/42259065/46581667-5974f400-ca88-11e8-8217-287bcafc1182.PNG?raw=true)
