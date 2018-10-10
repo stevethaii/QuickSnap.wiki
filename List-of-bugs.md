@@ -3,7 +3,7 @@
 Found the bug
 
 ![untitled](https://user-images.githubusercontent.com/42259144/46715863-7a6a5e80-ccad-11e8-870d-aa616e24d4fc.png?raw=true)
-Fix the bug
+Fixed
 
 ![untitled](https://user-images.githubusercontent.com/42259144/46715512-08dde080-ccac-11e8-872e-7da8707ce6a2.png?raw=true)
 
